@@ -34,31 +34,31 @@ This project helps users manage daily expenses with a clean UI, interactive char
 
 ### 🏠 Dashboard
 
-![Dashboard](./images/dashboard.png)
+![Dashboard](./dashboard.png)
 
 ---
 
 ### 📊 Charts
 
-![Charts](./images/charts.png)
+![Charts](./charts.png)
 
 ---
 
 ### 🌙 Dark Toggle
 
-![Dark Mode](./images/dark_toggle.png)
+![Dark Mode](./dark_toggle.png)
 
 ---
 
 ### 🌙 Dark Mode
 
-![Dark Mode](./images/darkMode.png)
+![Dark Mode](./darkMode.png)
 
 ---
 
 ### 🗑️ Delete Confirmation
 
-![Delete Modal](./images/deleteModal.png)
+![Delete Modal](./deleteModal.png)
 
 ---
 
