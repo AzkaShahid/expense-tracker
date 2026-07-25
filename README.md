@@ -1,16 +1,174 @@
-# React + Vite
+# 💰 Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Expense Tracker web application built with **React** and **Vite**.  
+This project helps users manage daily expenses with a clean UI, interactive charts, category filtering, CSV import/export, dark mode, and much more.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 https://expense-tracker-bg8w.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- ➕ Add new expenses
+- ✏️ Edit existing expenses
+- 🗑️ Delete expenses
+- ↩️ Undo deleted expenses
+- 🔍 Search expenses
+- 📂 Filter by category
+- 📊 Dashboard summary
+- 📈 Expense Bar Chart
+- 🥧 Category Pie Chart
+- 🌙 Dark Mode
+- 💾 Local Storage support
+- 📤 Export expenses to CSV
+- 📥 Import expenses from CSV
+- 🔔 Toast notifications
+- 🪟 Custom confirmation modal
+- ⏳ Loading screen
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshots
+
+### 🏠 Dashboard
+
+![Dashboard](./images/dashboard.png)
+
+---
+
+### 📊 Charts
+
+![Charts](./images/charts.png)
+
+---
+
+### 🌙 Dark Toggle
+
+![Dark Mode](./images/dark_toggle.png)
+
+---
+
+### 🌙 Dark Mode
+
+![Dark Mode](./images/darkMode.png)
+
+---
+
+### 🗑️ Delete Confirmation
+
+![Delete Modal](./images/deleteModal.png)
+
+---
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- React Hooks (`useState`, `useEffect`)
+- Recharts
+- React Hot Toast
+- Papa Parse
+- Local Storage API
+
+---
+
+## 📁 Project Structure
+
+```text
+src
+│
+├── components
+│   ├── charts
+│   ├── ExpenseCard.jsx
+│   ├── ExpenseForm.jsx
+│   ├── ExpenseList.jsx
+│   ├── SearchBar.jsx
+│   ├── Summary.jsx
+│   ├── CategoryFilter.jsx
+│   ├── ExportButton.jsx
+│   ├── ImportButton.jsx
+│   ├── ConfirmationModal.jsx
+│   ├── LoadingScreen.jsx
+│   ├── EmptyState.jsx
+│   └── Header.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## 🎯 What I Learned
+
+While building this project I practiced:
+
+- Component-based architecture
+- React Hooks
+- State Management
+- Props
+- Event Handling
+- Conditional Rendering
+- Dynamic Lists
+- CRUD Operations
+- Local Storage
+- File Import & Export
+- Data Visualization
+- UI/UX Design
+- Responsive Layouts
+- Deploying React applications with Vercel
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/AzkaShahid/expense-tracker.git
+```
+
+Navigate into the project
+
+```bash
+cd expense-tracker
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## 👩‍💻 Developer
+
+**Azka Shahid**
+
+Android Developer | React Developer
+
+GitHub:
+https://github.com/AzkaShahid
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
