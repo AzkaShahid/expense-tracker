@@ -4,12 +4,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+
 A modern and responsive Expense Tracker web application built with **React** and **Vite**.  
 This project helps users manage daily expenses with a clean UI, interactive charts, category filtering, CSV import/export, dark mode, and much more.
 
 ## 🚀 Live Demo
 
 🌐 https://expense-tracker-bg8w.vercel.app/
+
+⭐ If you like this project, don't forget to star the repository!
 
 ---
 
@@ -77,6 +80,21 @@ This project helps users manage daily expenses with a clean UI, interactive char
 - React Hot Toast
 - Papa Parse
 - Local Storage API
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|------------|----------|
+| React | UI Development |
+| Vite | Build Tool |
+| JavaScript | Application Logic |
+| CSS3 | Styling |
+| Recharts | Charts |
+| React Hot Toast | Notifications |
+| Papa Parse | CSV Import & Export |
+| Local Storage API | Data Persistence |
 
 ---
 
@@ -160,6 +178,18 @@ Build for production
 npm run build
 ```
 
+---
+
+## 🚀 Future Improvements
+
+- Backend with Node.js & Express
+- MongoDB Database
+- User Authentication
+- Cloud Data Sync
+- Expense Budgets
+- Monthly Reports
+- Mobile Responsive Improvements
+  
 ---
 
 ## 👩‍💻 Developer
