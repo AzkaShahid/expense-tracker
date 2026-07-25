@@ -1,4 +1,8 @@
 # 💰 Expense Tracker
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![Vite](https://img.shields.io/badge/Vite-Frontend-purple?logo=vite)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 A modern and responsive Expense Tracker web application built with **React** and **Vite**.  
 This project helps users manage daily expenses with a clean UI, interactive charts, category filtering, CSV import/export, dark mode, and much more.
